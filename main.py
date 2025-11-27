@@ -1,6 +1,5 @@
 import psutil
 import platform
-import time
 import cpuinfo
 import subprocess
 import os
